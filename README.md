@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hey there, I'm **Aditya Singh**
 
-<!--
-**AdityaSingh5025/AdityaSingh5025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Full Stack Developer (MERN)** | ☁️ **DevOps Enthusiast**  
+🚀 I love building scalable web applications, optimizing workflows, and automating deployments.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🌱 Currently sharpening my skills in **MERN stack** & **DevOps**.  
+- 🧩 Passionate about creating clean, efficient, and maintainable systems.  
+- ⚙️ Exploring **Docker**, **Kubernetes**, **CI/CD**, and **Cloud Infrastructure**.  
+- 💡 Constantly learning and experimenting with new technologies.
+
+---
+
+## 📫 Connect With Me
+📧 **adityasngh5025@gmail.com**
+
